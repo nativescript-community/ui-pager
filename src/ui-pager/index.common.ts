@@ -68,6 +68,29 @@ const booleanConverter = (v: any): boolean => String(v) === 'true';
 
 let UNIQUE_VIEW_TYPE = 0;
 
+/**
+ * The attributes of a `<pager>`: the JSX typings of the svelte bindings are built from this interface, so a
+ * property is an element attribute when it is declared here. Merged into `PagerBase` below.
+ */
+export interface PagerProperties {
+    items: any[] | ItemsSource;
+    selectedIndex: number;
+    canGoRight: boolean;
+    canGoLeft: boolean;
+    spacing: CoreTypes.PercentLengthType;
+    peaking: CoreTypes.PercentLengthType;
+    perPage: number;
+    circularMode: boolean;
+    autoPlayDelay: number;
+    autoPlay: boolean;
+    preserveIndexOnItemsChange: boolean;
+    orientation: Orientation;
+    transformers: string;
+    loadMoreCount: number;
+    disableSwipe: boolean;
+}
+export interface PagerBase extends PagerProperties {}
+
 @CSSType('Pager')
 export abstract class PagerBase extends View implements AddChildFromBuilder {
     static mRegisteredTransformers = {};
@@ -84,21 +107,11 @@ export abstract class PagerBase extends View implements AddChildFromBuilder {
 
     public static knownFunctions = ['itemTemplateSelector', 'itemIdGenerator']; // See component-builder.ts isKnownFunction
 
-    public items: any[] | ItemsSource;
-    public selectedIndex: number;
     public itemTemplate: string | Template;
     public itemTemplates: string | KeyedTemplate[];
     public canGoRight = true;
     public canGoLeft = true;
-    public spacing: CoreTypes.PercentLengthType;
-    public peaking: CoreTypes.PercentLengthType;
-    public perPage: number;
-    public circularMode: boolean;
-    public autoPlayDelay: number;
-    public autoPlay: boolean;
     public preserveIndexOnItemsChange: boolean = false;
-    public orientation: Orientation;
-    public transformers: string;
     public loadMoreCount: number = 1;
     public disableSwipe: boolean = false;
 
