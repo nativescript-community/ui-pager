@@ -4,7 +4,7 @@ import { CoreTypes, EventData, ItemEventData, PropertyChangeData, View } from '@
 import { profile } from '@nativescript/core/profiling';
 import { ContentView, LayoutBase, StackLayout, ViewBase } from '@nativescript/core/ui';
 import { NativeViewElementNode, TemplateElement, TemplateInstance, ViewNode, createElement, registerElement, registerNativeViewElement } from '@nativescript-community/svelte-native/dom';
-import { Pager, PagerItem, type PagerProperties } from '..';
+import { Pager, PagerItem, type PagerProperties, type PagerScrollEventData } from '..';
 // brings in the `svelteNative.JSX` types declared below
 import type {} from '@nativescript-community/svelte-native';
 
@@ -32,7 +32,7 @@ declare global {
             paddingRight?: string | number | CoreTypes.LengthDipUnit | CoreTypes.LengthPxUnit;
             paddingTop?: string | number | CoreTypes.LengthDipUnit | CoreTypes.LengthPxUnit;
             'on:selectedIndexChange'?: (args: PropertyChangeData) => void;
-            'on:scroll'?: (args: EventData) => void;
+            'on:scroll'?: (args: PagerScrollEventData) => void;
             'on:swipe'?: (args: EventData) => void;
             'on:swipeStart'?: (args: EventData) => void;
             'on:swipeOver'?: (args: EventData) => void;
