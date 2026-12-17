@@ -1,8 +1,18 @@
-import { View } from '@nativescript/core';
+import { EventData, View } from '@nativescript/core';
 import { PagerBase, PagerItem } from './index.common';
 
-export { ItemsSource, PagerError, PagerLog, PagerItem } from './index.common';
+export { ItemsSource, PagerError, PagerLog, PagerItem, type PagerProperties } from './index.common';
 export type Orientation = 'horizontal' | 'vertical';
+
+/** The `scroll` event. */
+export interface PagerScrollEventData extends EventData {
+    /** the page the scroll started from */
+    selectedIndex: number;
+    /** the page, plus the fraction scrolled towards the next one */
+    currentPosition: number;
+    scrollX: number;
+    scrollY: number;
+}
 
 export declare class Pager extends PagerBase {
     cache: boolean;
