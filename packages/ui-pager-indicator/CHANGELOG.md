@@ -3,6 +3,10 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [14.4.0](https://github.com/nativescript-community/ui-pager/compare/v14.3.0...v14.4.0) (2026-12-19)
+
+**Note:** Version bump only for package @nativescript-community/ui-pager-indicator
+
 ## [14.3.0](https://github.com/nativescript-community/ui-pager/compare/v14.2.2...v14.3.0) (2026-11-26)
 
 **Note:** Version bump only for package @nativescript-community/ui-pager-indicator
