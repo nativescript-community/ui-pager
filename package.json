@@ -45,7 +45,7 @@
         "sync.test": "node ./tools/sync.js",
         "tsc": "cpy '**/*.d.ts' '../plugin' --parents --cwd=src && tsc -skipLibCheck -d",
         "update": "node ./tools/update.js",
-        "commit_readme_doc_changes": "git add docs *.md ; git commit -m \"readme/doc\" ; echo \"commit readme doc done\"",
+        "commit_readme_doc_changes": "git add docs *.md 'packages/*/README.md' ; git commit -m \"readme/doc\" ; echo \"commit readme doc done\"",
         "fullclean": "npm run clean && rimraf -g 'packages/**/node_modules' 'demo-*/hooks' 'demo-*/node_modules' 'package-lock.json' 'pnpm-lock.yaml' 'node_modules'",
         "doc": "node tools/builddoc.mjs"
     },

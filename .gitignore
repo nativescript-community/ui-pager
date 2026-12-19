@@ -49,7 +49,6 @@ Pods
 /packages/README.md
 packages/**/*js
 packages/**/*.d.ts
-packages/**/svelte5/*.svelte
 packages/typings
 packages/**/angular
 packages/**/*.ngsummary.json
