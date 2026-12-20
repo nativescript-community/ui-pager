@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file.
 See [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [14.4.1](https://github.com/nativescript-community/ui-pager/compare/v14.4.0...v14.4.1) (2026-12-20)
+
+### Bug Fixes
+
+* **svelte5:** ship Pager.svelte again ([a7204d4](https://github.com/nativescript-community/ui-pager/commit/a7204d48f5f799dfe2a07e2c7744f0b77a665f8c))
+
 ## [14.4.0](https://github.com/nativescript-community/ui-pager/compare/v14.3.0...v14.4.0) (2026-12-19)
 
 ### Features
